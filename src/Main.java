@@ -15,12 +15,17 @@ public class Main {
 
     public static void main(String[] args) {
 
-        int[] arr = {2, 5, 3, 4};
+        int[] arr = {2, 10, 20, 45, 5, 3, 4};
         int target = 3;
 
         Main m = new Main();
-        System.out.println(m.linearSearch(arr, target));
+        int value = m.linearSearch(arr, target);
 
+        if (value == -1) {
+            System.out.println("Element is not present in the array");
+        } else {
+            System.out.println("Element present at index " + value);
+        }
 
     }
 }
